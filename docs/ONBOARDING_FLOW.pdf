@@ -1,0 +1,8 @@
+Onboarding Flow v2.2
+Step 1: Basic Info → (Name, Age, Income, City)
+Step 2: Monthly Expenses → (Rent, Grocery, etc.)
+Step 3: Family Info → (Marital, Children, Dependents)
+Step 4: Risk Profile → (Tolerance, Horizon)
+
+✅ All data saved to `users` in DB
+✅ On completion: redirect to `/dashboard`
