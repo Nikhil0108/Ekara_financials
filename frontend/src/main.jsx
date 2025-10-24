@@ -1,4 +1,3 @@
-// src/main.jsx
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
@@ -19,17 +18,3 @@ ReactDOM.createRoot(document.getElementById('root')).render(
   </React.StrictMode>
 );
 
-
-// // frontend/src/main.jsx
-// import React from 'react';
-// import ReactDOM from 'react-dom/client';
-// import './assets/styles/tailwind.css';
-// import 'lucide-react';
-
-// ReactDOM.createRoot(document.getElementById('root')).render(
-//   <React.StrictMode>
-//     <h1 style={{ textAlign: 'center', marginTop: '100px' }}>
-//       🎯 Reaching Root!
-//     </h1>
-//   </React.StrictMode>
-// );
